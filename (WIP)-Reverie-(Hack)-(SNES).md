@@ -28,7 +28,7 @@ The game will expect you to take notes of many of the things you come across. Dr
 This guide will not provide any map or screenshots. Pick your tool of choice, be it a notebook or software and take the time to explore and do things at your pace. When you get stuck, come back here, and we'll try to help :)
 
 ### How to use this guide
-This guide will work you through each step of the game, following the set's order of achievements. However, the game itself is not entirely linear and some things can be solved in a different order. If you're stuck, try and see if there are other places you could explore before checking the solution here.
+This guide will work you through each step of the game, breaking things down in zones or puzzles. However the game itself is not entirely linear and some things can be solved in various orders. If you're stuck, try and see if there are other places you could explore before checking the solution here. Each section will hint back to other places you may need to visit before it can be solved, so don't hesitate to jump around. Almost all achievements will have to be earned on your path to completing the game. The other ones will be mentioned in the hints for their respective puzzle, and in the extra section at the end of this guide.
 
 To avoid spoiling things unintentionally, the guide will present itself as a series of hint:
 <details>
@@ -48,6 +48,14 @@ Good luck!
 </details>
 </details>
 
+### Notes on accessibility.
+
+The game expects the following that may not be possible for all players:
+- Differentiate between colors (purple, red, orange, yellow, green, blue). I can not guarantee it, but for the puzzles that require it, I will give a warning, and provide the full solution if I can, things should be doable. (TODO: is it only subterrane?)
+- Hearing. If you cannot play with sound or have some hearing impairment, one puzzle may be fully impossible to complete, as the puzzle and answer to it is fully randomized and cannot be provided. However, this puzzle is actually completely skippable, the only thing you would be missing out on is the one missable achievement in the set.
+- Recognize sound pitch (TODO: is that the correct word). Another puzzle expects the player to differentiate between higher and lower notes and reproduce a tune based on it. If this is an issue for you there are tools that can help though, that I have used myself and will be sharing in the appropriate section of the guide
+- Execution: There is one sticking point in the game that requires some amount of platforming dexterity and leads to death, which may require to solve again some puzzles. Similar to other parts though, it can technically be avoided if needed, and I will be sharing that in the guide as well.
+
 # 4) Main Walkthrough
 
 > [!TIP]
@@ -62,6 +70,8 @@ The only missable achievement requires a sort of puzzle sequence breaking to be 
 <!-- "exit" 1: individual puzzles -->
 [**Step 1: Figuring out the world**](#step-1-dummy-step--total-points-999) 
 
+### Venture into Treetops
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/570893.png">
 
 <big><pre>
@@ -69,7 +79,132 @@ The only missable achievement requires a sort of puzzle sequence breaking to be 
 _Earn a tool in Treetops by solving the mystery of the noteblocks_
 </pre></big>
 
-    
+<details><summary>🗺️ Puzzle's Location</summary>
+  <details><summary>The puzzle can be found in a forest</summary>
+    <details><summary>Its location is not visible in the in-game map</summary>
+      <details><summary>It is found in a side room in Treetops</summary>
+        The puzzle is accessed from the right side of a room in the middle column of the map
+      </details>
+    </details>
+  </details>
+</details>
+
+<details><summary>❓ Puzzle's Goal</summary>
+  <details><summary>The puzzle input is composed of 6 elements</summary>
+    <details><summary>You need to hit the 6 note blocks in a specific way</summary>
+      <details><summary>The music box will indicate what is expected of you</summary>
+        You need to reproduce the music box's tune by hitting the note blocks in the correct order
+      </details>
+    </details>
+  </details>
+</details>
+
+<details><summary>🔍📝 Puzzle's Requirements</summary>
+  <details><summary>Everything can be found in Treetops</summary>
+    <details><summary>You need to find what the note blocks correspond to</summary>
+      <details><summary>Search the houses around treetops</summary>
+        Each block corresponds to a sound effect (note: the sounds effects are different on each save file)
+        <details><summary>What about *that* one?</summary>
+          <details><summary>The 6th block is broken</summary>
+            <details><summary>With information about 5 out of 6 blocks, the last one can be deduced</summary>
+              If the music box plays a sound effect you haven't heard, it must be the one corresponding to the broken block
+            </details>
+          </details>
+        </details>
+      </details>
+    </details>
+  </details>
+</details>
+
+<details><summary>💡 Puzzle's Solve</summary>
+  <details><summary>If you have all the information, it should be straightforward</summary>
+    <details><summary>Mistakes do not reset progress. Hit the music box for a new tune if you're not sure of what you heard.</summary>
+      <details><summary>You can pause the game between each sound effect if you need to</summary>
+        <details><summary>Hit the blocks that correspond to the sound effects you heard in order</summary>
+          Do it properly and the candle will light up. Do it 3 times to complete the puzzle and get your reward.
+          <details><summary>🎁 What now?</summary>
+            <details><summary>This item will be useful another zone.</summary>
+              If you already found the location, head to the corresponding section for help. If not, keep exploring the world.
+            </details>
+          </details>
+        </details>
+      </details>
+    </details>
+  </details>
+</details>
+
+
+### Subterrane Plumbing
+
+<details><summary>🗺️ Puzzle's Location</summary>
+  <details><summary>The puzzle can be found underground</summary>
+    <details><summary>Its location is spread across multiple screens in Subterrane</summary>
+      <details><summary>Examine the pipes that enter and exit the zone</summary>
+        A pink pipe filled with water enters Subterrane from the left. A pink pipe exists to the right to another zone, with no water flowing.
+      </details>
+    </details>
+  </details>
+</details>
+
+<details><summary>❓ Puzzle's Goal</summary>
+  <details><summary>You need to make the water flow through Subterrane to the exit pipe to the right of it.</summary>
+    <details><summary>The puzzle input is composed of 4 elements</summary>
+      <details><summary>You need to hit the 4 special "pipe" blocks in a specific way</summary>
+        <details><summary>Something else is needed to restore the flow</summary>
+          You need to hit the switch near the "exit" waterway to check your solution
+        </details>
+      </details>
+    </details>
+  </details>
+</details>
+
+<details><summary>🔍📝 Puzzle's Requirements</summary>
+  <details><summary>Everything can be found in Subterrane</summary>
+    <details><summary>You need to understand what the special pipe blocks mean</summary>
+      <details><summary>The blocks dictate how water will flow at a "pipe knot"</summary>
+        <details><summary>There is no hint for this in the game</summary>
+          <details><summary>Pay attention to the "pipe knots" structure, and the pattern on the blocks</summary>
+            <details><summary>The pattern on the blocks represent the gray square part at the center of each knot</summary>
+              <details><summary>The pattern on the blocks represent pipes that are inside the gray square</summary>
+                <details><summary>Here's a vizualisation if needed:</summary>
+                  <img width="195" height="152" alt="image" src="https://github.com/user-attachments/assets/cc55da09-73c0-445d-81d4-da6610a68054" />
+                  In this example, there is a pipe linking the orange and red, blue and pink/purple and yellow and green pipes.
+                </details>
+              </details>
+            </details>
+          </details>
+        </details>
+      </details>
+    </details>
+  </details>
+</details>
+
+<details><summary>💡 Puzzle's Solve</summary>
+  <details><summary>If you have all the information, it should be straightforward</summary>
+    <details><summary>Mistakes do not reset progress. Hit the music box for a new tune if you're not sure of what you heard.</summary>
+      <details><summary>You can pause the game between each sound effect if you need to</summary>
+        <details><summary>Hit the blocks that correspond to the sound effects you heard in order</summary>
+          Do it properly and the candle will light up. Do it 3 times to complete the puzzle and get your reward.
+          <details><summary>🎁 What now?</summary>
+            <details><summary>This item will be useful another zone.</summary>
+              If you already found the location, head to the corresponding section for help. If not, keep exploring the world.
+            </details>
+          </details>
+        </details>
+      </details>
+    </details>
+  </details>
+</details>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/570895.png">
+
+<big><pre>
+[Better Hire a Plumber (5)](https://retroachievements.org/achievement/499567)
+_Fix the pipes in Subterrane_
+</pre></big>
+
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/570894.png">
 
 <big><pre>
