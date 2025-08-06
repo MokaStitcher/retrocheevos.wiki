@@ -58,19 +58,32 @@ The game expects the following that may not be possible for all players:
 
 # 4) Main Walkthrough
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/571099.png">
+
+<big><pre>
+[Reading is Fundamental! (1)](https://retroachievements.org/achievement/503562)
+_Press X to interact with the world around you_
+</pre></big>
+
+Free point, but a very important tool in this game. Don't hesitate to press the button around every suspicious looking thing to find clues and information.
+
+Once you enter the door, you will notice a timer starting to tick down. Before you worry about it though, you should find out what you are supposed to be doing within that timer. So go and explore. Map out the world, note down hints, and come back here if you're in need of help!
+
 > [!TIP]
-> Once you've started the game, make a backup of your save file with 0 exits completed.
+> Press start to open the menu. From there, you can see a rough map of your location, or press "ANEW" to go back to the beginning and reset the timer.
+> 
+> Now that you've started the game, make a backup of your save file with 0 exits completed.
 > This is not required in any way to complete the game, but will make your life easier for the last few achievements.
 
-Now go and explore. Map out the world, note down hints, and come back here if you're in need of help!
-
-The only missable achievement requires a sort of puzzle sequence breaking to be missed, so there's no need to worry about it, as long as you don't solve anything through brute-forcing or guessing, you will not miss it.
-<sub>(from now on this guide will stop trying to dissuade you from using it)
-
 <!-- "exit" 1: individual puzzles -->
-[**Step 1: Figuring out the world**](#step-1-dummy-step--total-points-999) 
+## [**Step 1: Figuring out the world**](#step-1-dummy-step--total-points-999) 
 
-### Venture into Treetops
+> [!NOTE]
+> This section contains the only missable achievement in the game: [It's Probably Some Kind of Hunting Lodge for Rich Weirdos](https://retroachievements.org/achievement/499569)
+> 
+> The achievement requires a sort of puzzle sequence breaking to be missed. As long as you don't solve anything through brute-forcing or guessing you will not miss it, so don't worry about it.
+
+### Music in Treetops
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/570893.png">
 
@@ -121,26 +134,36 @@ _Earn a tool in Treetops by solving the mystery of the noteblocks_
     <details><summary>Mistakes do not reset progress. Hit the music box for a new tune if you're not sure of what you heard.</summary>
       <details><summary>You can pause the game between each sound effect if you need to</summary>
         <details><summary>Hit the blocks that correspond to the sound effects you heard in order</summary>
-          Do it properly and the candle will light up. Do it 3 times to complete the puzzle and get your reward.
-          <details><summary>🎁 What now?</summary>
-            <details><summary>This item will be useful another zone.</summary>
-              If you already found the location, head to the corresponding section for help. If not, keep exploring the world.
-            </details>
-          </details>
+          Do it properly and a candle will light up. Do it 3 times to complete the puzzle and get your reward.
         </details>
       </details>
     </details>
   </details>
 </details>
 
+<details><summary>Solved! 🎉 ...Now what?</summary>
+  <details><summary>This item will be useful another zone.</summary>
+    If you already found the location, head to the corresponding section for help. If not, keep exploring the world.
+  </details>
+</details>
 
-### Subterrane Plumbing
+
+### Plumbing in Subterrane
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/570895.png">
+
+<big><pre>
+[Better Hire a Plumber (5)](https://retroachievements.org/achievement/499567)
+_Fix the pipes in Subterrane_
+</pre></big>
 
 <details><summary>🗺️ Puzzle's Location</summary>
   <details><summary>The puzzle can be found underground</summary>
     <details><summary>Its location is spread across multiple screens in Subterrane</summary>
       <details><summary>Examine the pipes that enter and exit the zone</summary>
-        A pink pipe filled with water enters Subterrane from the left. A pink pipe exists to the right to another zone, with no water flowing.
+        <details><summary>A pink pipe filled with water enters Subterrane from the left.</summary>
+          A pink pipe exists to the right to another zone, with no water flowing.
+        </details>
       </details>
     </details>
   </details>
@@ -151,7 +174,7 @@ _Earn a tool in Treetops by solving the mystery of the noteblocks_
     <details><summary>The puzzle input is composed of 4 elements</summary>
       <details><summary>You need to hit the 4 special "pipe" blocks in a specific way</summary>
         <details><summary>Something else is needed to restore the flow</summary>
-          You need to hit the switch near the "exit" waterway to check your solution
+          You need to hit the switch near the "exit" waterway to validate your solution
         </details>
       </details>
     </details>
@@ -160,15 +183,15 @@ _Earn a tool in Treetops by solving the mystery of the noteblocks_
 
 <details><summary>🔍📝 Puzzle's Requirements</summary>
   <details><summary>Everything can be found in Subterrane</summary>
-    <details><summary>You need to understand what the special pipe blocks mean</summary>
-      <details><summary>The blocks dictate how water will flow at a "pipe knot"</summary>
-        <details><summary>There is no hint for this in the game</summary>
+    <details><summary>You need to understand what the special blocks in the zone do</summary>
+      <details><summary>There is no hint for this in the game, only logic is needed</summary>
+        <details><summary>The blocks dictate how water will flow at a "pipe knot"</summary>
           <details><summary>Pay attention to the "pipe knots" structure, and the pattern on the blocks</summary>
-            <details><summary>The pattern on the blocks represent the gray square part at the center of each knot</summary>
-              <details><summary>The pattern on the blocks represent pipes that are inside the gray square</summary>
-                <details><summary>Here's a vizualisation if needed:</summary>
+            <details><summary>The pattern on the blocks can be mapped to a specific part of the pipe knot</summary>
+              <details><summary>The pattern on the blocks represent pipes that are inside the gray square in the middle of each "knot"</summary>
+                <details><summary>Here's a visualization if needed:</summary>
                   <img width="195" height="152" alt="image" src="https://github.com/user-attachments/assets/cc55da09-73c0-445d-81d4-da6610a68054" />
-                  In this example, there is a pipe linking the orange and red, blue and pink/purple and yellow and green pipes.
+                  In this example, there would be a pipe linking the orange and red, blue and pink/purple and yellow and green pipes.
                 </details>
               </details>
             </details>
@@ -176,18 +199,52 @@ _Earn a tool in Treetops by solving the mystery of the noteblocks_
         </details>
       </details>
     </details>
+    <details><summary>If differentiating the pipe colors is an issue:</summary>
+      Differentiating them isn't strictly necessary, as things can be deduced from following the pipes from a screen to the next. 
+      <details><summary>Still, here is map of all pipes and their colors:</summary>
+<img width="1418" height="1208" alt="image" src="https://github.com/user-attachments/assets/0fbf49cf-fb9b-4766-9a38-d8c1e29de668" />
+      </details>
+    </details>
   </details>
 </details>
 
 <details><summary>💡 Puzzle's Solve</summary>
-  <details><summary>If you have all the information, it should be straightforward</summary>
-    <details><summary>Mistakes do not reset progress. Hit the music box for a new tune if you're not sure of what you heard.</summary>
-      <details><summary>You can pause the game between each sound effect if you need to</summary>
-        <details><summary>Hit the blocks that correspond to the sound effects you heard in order</summary>
-          Do it properly and the candle will light up. Do it 3 times to complete the puzzle and get your reward.
-          <details><summary>🎁 What now?</summary>
-            <details><summary>This item will be useful another zone.</summary>
-              If you already found the location, head to the corresponding section for help. If not, keep exploring the world.
+  <details><summary>If you understand how the blocks work it shouldn't cause too much trouble</summary>
+    <details><summary>Follow the pipe with water in it, turning the blocks as you go so that the water flow doesn't stop</summary>
+      <details><summary>Once you think you're good, press the button near the exit to send the water running</summary>
+        If it doesn't work, take it from the top again and retry
+        <details><summary>Step by step solution, if needed</summary>
+          <details><summary>The first block is towards the bottom of the zone</summary>
+            Hit it 3 times to make the water flow from the purple pipe to the white one
+          </details>
+          <details><summary>The second block is in the top left</summary>
+            Hit it 3 times to make the water flow from the white pipe to the red one
+          </details>
+          <details><summary>The third block is towards the center of the zone</summary>
+            Hit it twice to make the water flow from the red pipe to the orange one
+          </details>
+          <details><summary>The last block is in the top right</summary>
+            Hit it once to make the water flow from the red pipe to the purple one
+          </details>
+          Finally, hit the blue switch in the bottom right of Subterrane
+        </details>
+      </details>
+    </details>
+  </details>
+</details>
+
+<details><summary>Solved! 🎉 ...Now what?</summary>
+  <details><summary>This puzzle had more than a single effect on the world</summary>
+    <details><summary>The first one is outside of Subterrane</summary>
+      Follow the water pipe to the next zone and see what's there. See you in the appropriate section.
+    </details>
+    <details><summary>The second one is in Subterrane</summary>
+      <details><summary>Did you notice somewhere something similar to an element of the puzzle you just solved?</summary>
+        <details><summary>Remember what the switch you just pressed looked like?</summary>
+          OK, I'll be nice: <img width="24" height="23" alt="image" src="https://github.com/user-attachments/assets/8e9447da-446f-4609-a24a-839702e6b6b9" />
+          <details><summary>There's something in subterrane that looks like it</summary>
+            <details><summary>Check in the center of the zone</summary>
+              Looks like solving the puzzle and pressing that switch has blocked a path... We couldn't go through there anyway, but this might be important for later. <img width="96" height="65" alt="image" src="https://github.com/user-attachments/assets/11bbe596-ed18-4d1e-a94d-ef837e08f33a" />
             </details>
           </details>
         </details>
@@ -196,12 +253,7 @@ _Earn a tool in Treetops by solving the mystery of the noteblocks_
   </details>
 </details>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/570895.png">
-
-<big><pre>
-[Better Hire a Plumber (5)](https://retroachievements.org/achievement/499567)
-_Fix the pipes in Subterrane_
-</pre></big>
+### Lava Treasure in Caldera
 
 
 
@@ -528,14 +580,6 @@ _Disrupt the natural order and collapse the dream_
 <big><pre>
 [A Dream Restored (10)](https://retroachievements.org/achievement/503561)
 _Perform a sacred dance to restore the collapsed dream_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/571099.png">
-
-<big><pre>
-[Reading is Fundamental! (1)](https://retroachievements.org/achievement/503562)
-_Press X to interact with the world around you_
 </pre></big>
 
     
